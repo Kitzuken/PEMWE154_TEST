@@ -1,0 +1,4 @@
+uploads/covers/*
+!uploads/covers/.gitkeep
+.DS_Store
+Thumbs.db

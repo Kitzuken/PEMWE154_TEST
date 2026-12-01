@@ -1,0 +1,5 @@
+# Cegah eksekusi script di folder upload
+<FilesMatch "\.(php|phtml|php\d|phar)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes
